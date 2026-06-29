@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Manager App</h1>
+        <p style="text-align:center; font-size:14px; color:#aaa;">
+    Stay organized. Stay productive 🚀
+</p>
+
+        <button id="themeBtn" onclick="toggleTheme()">🌞 Light Mode</button>
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Enter task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <p id="dateTime" style="text-align:center; color:#aaa;"></p>
+        <p id="TaskStats" style="text-align:center; color:#aaa;"></p>
+        <p id="emptyMessage" style="text-align:center; color:#aaa;"></p>    
+        
+        <ul id="taskList"></ul>
+    
+
+    <footer>
+    Built with ❤️ using HTML, CSS & JavaScript
+</footer>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
